@@ -1,0 +1,28 @@
+# Flashscore Scraper Starter
+
+> Zero-dependency Python and Node.js CLI starter for the Flashscore Scraper Apify Actor. Returns one JSON row per match across 16 sports, with optional xG, stats, lineups and bookmaker odds.
+
+## Quick facts
+
+- Product: https://apify.com/benthepythondev/flashscore-scraper
+- OpenAPI: https://apify.com/benthepythondev/flashscore-scraper/api/openapi
+- Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~flashscore-scraper/run-sync-get-dataset-items
+- Auth: Authorization: Bearer $APIFY_TOKEN (free token at https://console.apify.com/settings/integrations)
+- Price: $0.0005 per match on the Free Apify plan ($0.00044 from Gold up); $0.001 per match for details or odds; $0.00005 per run start
+- Sports: football, tennis, basketball, hockey, american-football, baseball, handball, floorball, futsal, volleyball, cricket, darts, badminton, water-polo, table-tennis, esports
+- Day range: -7 to 7 from today
+
+## Files
+
+- python/fetch_flashscore.py: Python 3.9+ CLI, zero dependencies
+- node/fetch_flashscore.mjs: Node.js 18+ CLI, zero dependencies
+- examples/premier-league-details.json: sample input with details and odds
+- tests/test_starter.py: unit tests
+
+## Example input
+
+{"sports":["football"],"days":[0],"status":"live","includeDetails":true,"includeOdds":true,"maxItems":20}
+
+## Output fields
+
+id, url, sport, league.name, league.country, league.fullName, startTime, status, stage, home.name, away.name, homeScore, awayScore, winner, scrapedAt, details.info, details.incidents, details.statistics, details.lineups, odds

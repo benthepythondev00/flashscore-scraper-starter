@@ -1,0 +1,9 @@
+{
+  "sports": ["football"],
+  "days": [-1],
+  "leagues": ["england: premier league"],
+  "status": "finished",
+  "includeDetails": true,
+  "includeOdds": true,
+  "maxItems": 50
+}
